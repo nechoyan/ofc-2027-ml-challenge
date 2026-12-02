@@ -33,3 +33,17 @@ thead th{background:#f3f5f6;font-weight:400;color:#4c5c6b}th,td{border-bottom-co
 .people-list li{font-size:1.07rem}.site-footer{background:#f7f8f9;color:#65707a}
 @media(max-width:800px){.site-header nav a{padding:9px 0 12px;font-size:.875rem}.intro{padding-top:36px}.split-section{padding:35px 0}.closing h2{font-size:1.8rem}}
 @media(max-width:480px){body{font-size:16px}.site-header nav a{font-size:.875rem}.brand{font-size:1.1rem}.lede{font-size:1.04rem}.section{padding:32px 0}.task-number{font-size:1.45rem}}
+
+/* Academic directory for the organisers and contributors. */
+.organiser-credit{font-size:.875rem;color:#65707a;line-height:1.7;margin:18px 0 0;max-width:920px}
+.people-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 28px;list-style:none;margin:26px 0 0;padding:0}
+.person-card{display:flex;align-items:flex-start;gap:15px;padding:20px 0;border-top:1px solid #e1e4e7;min-width:0}
+.portrait-link,.portrait-placeholder{display:block;flex:0 0 96px;width:96px;height:112px}
+.portrait-link img{display:block;width:96px;height:112px;object-fit:cover;object-position:center 22%;border:1px solid #e0e4e7;border-radius:2px;background:#f3f5f6}
+.portrait-placeholder{display:flex;align-items:center;justify-content:center;background:#f1f3f5;border:1px solid #e0e4e7;color:#8b96a0;font-family:Georgia,'Times New Roman',serif;font-size:1.8rem;border-radius:2px}
+.person-details{min-width:0}.person-card h3{font-size:1.14rem;line-height:1.4;letter-spacing:0;margin:0 0 6px;overflow-wrap:break-word}
+.person-card h3 a{color:#28323d;text-decoration:none}.person-card h3 a:hover{text-decoration:underline;color:#6e293a}
+.person-card .person-affiliation{font-size:.875rem;line-height:1.5;color:#65707a;margin:0 0 8px}
+.person-card .person-links{font-size:.875rem;line-height:1.5;margin:0}
+@media(max-width:920px){.people-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 28px}}
+@media(max-width:560px){.people-grid{grid-template-columns:1fr;gap:0}.person-card{gap:20px}.person-card h3{font-size:1.2rem}}
